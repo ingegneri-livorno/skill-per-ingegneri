@@ -7,6 +7,11 @@ e questa skill aderisce a [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+### Added (closes #524, closes #528)
+- Sezione "Geotermia a circuito aperto" in SKILL.md e nuovo estratto `references/estratti/geotermia-circuito-aperto-dm-364-2026.md`, basati sul testo integrale del D.M. MASE 11 novembre 2026, n. 364 (attuazione art. 25 c. 6-bis D.Lgs. 199/2021), avviso in GU Serie Generale n. 274 del 24 novembre 2026 (rif. 26A06115). Data del decreto 11/11/2026 (il 12/11/2026 e' la data del comunicato stampa MASE). Il DM non modifica gli Allegati A, B, C del D.Lgs. 190/2024 e rinvia le soglie dei regimi semplificati a un tavolo tecnico (art. 10 c. 1): la skill non colloca il circuito aperto in un regime.
+- Fonti `references/fonti/dm-mase-364-2026.md` e `references/fonti/gu-sg-274-2026-avviso-26a06115.md`, con voci SHA256 in `sources.yaml`.
+- Nota nel task `classifica-regime-amministrativo` per il geotermico a circuito aperto; voce in `normative_refs` e tag `geotermia`.
+
 ## [0.1.0-alpha] - 2026-08-09
 
 ### Added (closes #489)
