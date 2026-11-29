@@ -6,7 +6,7 @@
 
 - Decreto del **Ministro** dell'ambiente e della sicurezza energetica **11 novembre 2026, n. 364** (protocollo `DECRETI MINISTRO.R.0000364.11-11-2026`), in attuazione dell'**art. 25, c. 6-bis, D.Lgs. 199/2021** (premesse; art. 1 c. 2).
 - Pubblicato sul sito MASE; della sua adozione e' dato avviso in **GU Serie Generale n. 274 del 24 novembre 2026**, rif. **26A06115** (avviso; art. 10 c. 3).
-- Entra in vigore il **giorno successivo alla pubblicazione sul sito MASE** (art. 10 c. 3): la data di quella pubblicazione non e' nel PDF. Il comunicato stampa MASE del 12/11/2026 (non trascritto, contesto non normativo) non e' la data del decreto.
+- Entra in vigore il **giorno successivo alla pubblicazione sul sito MASE** (art. 10 c. 3): la data di quella pubblicazione non e' nel PDF e va verificata sul sito MASE.
 
 ## 1. Ambito: quando il DM si applica
 
@@ -19,7 +19,9 @@
 ## 2. Regime amministrativo: cosa dice (e non dice) il DM - risposta al punto 2 dell'issue #528
 
 - [ ] Il DM **non modifica** gli Allegati A, B e C del D.Lgs. 190/2024 e **non indica** quale regime (attivita' libera, PAS, autorizzazione unica) si applichi al circuito aperto.
-- [ ] Nel testo trascritto degli allegati il **circuito aperto non e' nominato**: l'Allegato A sez. I lett. s) e l'Allegato B sez. I lett. n) riguardano solo **sonde geotermiche a circuito chiuso** (soglie 50 kW e 500 kW con limiti di profondita'); l'Allegato C sez. I lett. e) richiama "impianti geotermici di potenza fino a 300 MW" senza distinguere il circuito.
+- [ ] Nel testo trascritto degli allegati il **circuito aperto non e' nominato in modo esplicito**: l'Allegato A sez. I lett. s) e l'Allegato B sez. I lett. n) riguardano **sonde geotermiche a circuito chiuso** (soglie 50 kW e 500 kW con limiti di profondita').
+- [ ] **Voci candidate**: il DM comprende nell'impianto la pompa di calore acqua-acqua (art. 2 lett. j) e ne fa la potenza ai fini abilitativi (art. 3 c. 5 lett. a), quindi entrano in gioco anche le voci sulle pompe di calore: All. A sez. I lett. n) (pompe di calore a servizio di edifici), All. B sez. I lett. q) (pompe di calore asservite a processi produttivi fino a 50 MW), All. C sez. I lett. e) (impianti geotermici fino a 300 MW) e All. C sez. I lett. i) (pompe di calore asservite a processi produttivi "diverse da quelle di cui alla lettera e)", oltre 50 e fino a 300 MW).
+- [ ] La lett. i) dell'Allegato C esclude espressamente le pompe di calore "di cui alla lettera e)": la geotermia e' trattata separatamente dalle pompe di calore generiche. La scelta tra le voci candidate resta **aperta**, come le soglie dell'art. 10 c. 1.
 - [ ] Le **soglie di potenza per i regimi semplificati** delle piccole utilizzazioni locali sono **rinviate** a un **tavolo tecnico permanente** MASE-Regioni-Province autonome-Comuni (art. 10 c. 1). Finche' non sono fissate, la collocazione del circuito aperto negli allegati resta **da verificare con l'amministrazione competente**: non dedurla per analogia dal circuito chiuso.
 - [ ] **Adempimenti sul ciclo dell'acqua** previsti dal DM (il testo non li collega a un regime specifico):
   - [ ] **precondizione**: la **reimmissione in corpo idrico sotterraneo** e' subordinata all'**indagine preventiva ex art. 104 D.Lgs. 152/2006** che documenti l'**invarianza idrochimica** (art. 3 c. 4 lett. a);
