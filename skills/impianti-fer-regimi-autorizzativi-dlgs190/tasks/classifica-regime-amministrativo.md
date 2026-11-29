@@ -32,6 +32,7 @@ quali termini e documenti ne conseguono.
 - `references/estratti/triage-regimi-amministrativi.md` (checklist operativa).
 - `references/fonti/dlgs-190-2024-regimi.md` (testo verbatim di artt. 1, 5, 6, 7, 8, 9 e Allegati
   A, B, C).
+- `references/estratti/geotermia-circuito-aperto-dm-364-2026.md` e `references/fonti/dm-mase-364-2026.md` (solo per il geoscambio a circuito aperto).
 
 ## Procedura
 
@@ -46,6 +47,7 @@ quali termini e documenti ne conseguono.
 3. **Cerca l'intervento negli allegati**, in ordine A -> B -> C, nella sezione giusta (**I** nuova
    realizzazione, **II** impianti esistenti). Riporta **lettera e numero** della voce individuata,
    non solo il regime.
+   - **Geotermico a circuito aperto** (prelievo e reimmissione di acque sotterranee): gli allegati trascritti nominano solo le sonde a **circuito chiuso** (All. A sez. I lett. s; All. B sez. I lett. n) e il D.M. MASE 11 novembre 2026, n. 364 non colloca il circuito aperto in un regime, rinviando le soglie dei regimi semplificati a un tavolo tecnico (art. 10 c. 1). Non classificarlo per analogia: dichiaralo come **punto da confermare** con l'amministrazione competente e segnala gli adempimenti sul ciclo dell'acqua del DM (art. 3 c. 4 lett. a: indagine preventiva; c. 6 lett. a, d: autorizzazione usi secondari; c. 7: documenti per l'autorizzazione alla restituzione). Vedi `references/estratti/geotermia-circuito-aperto-dm-364-2026.md`.
 4. Se la voce e' nell'**Allegato A**, applica i **filtri dell'art. 7** in questo ordine:
    - c. 2: vincoli parte seconda D.Lgs. 42/2004, aree protette, Natura 2000, parte terza, rischio
      idrogeologico/difesa/salute/pubblica incolumita'/sismico/vulcanico/incendi -> **PAS**;

@@ -1708,6 +1708,8 @@ skills:
   normative_refs:
   - D.Lgs. 25 novembre 2024, n. 190 - artt. 1, 5, 6, 7, 8, 9 e Allegati A, B, C (testo consolidato, novellato dal D.Lgs. 178/2025)
   - D.M. MASE 15 luglio 2026, n. 223 - Modello Unico Parte III e modifiche al Modello Unico Parte I e II
+  - D.M. MASE 11 novembre 2026, n. 364 (GU SG n. 274 del 24/11/2026, avviso) - geoscambio a circuito aperto, art. 25 c. 6-bis
+    D.Lgs. 199/2021
   - D.Lgs. 199/2021 art. 19 c. 1 e art. 25 c. 3 lett. a); D.M. MASE 368/2024 (SUER); D.M. 297/2022 - richiamati
   version: 0.1.0-alpha
   status: alpha
@@ -1718,6 +1720,7 @@ skills:
   - autorizzazione-unica
   - suer
   - modello-unico
+  - geotermia
 - id: isolamento-sismico-ntc
   area: strutture-geotecnica
   title: Costruzioni con isolamento sismico (NTC 2018 par. 7.10)

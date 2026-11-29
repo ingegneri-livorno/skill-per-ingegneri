@@ -8,6 +8,7 @@ summary: "Inquadra il regime amministrativo di un impianto FER secondo il D.Lgs.
 normative_refs:
   - "D.Lgs. 25 novembre 2024, n. 190 - artt. 1, 5, 6, 7, 8, 9 e Allegati A, B, C (testo consolidato, novellato dal D.Lgs. 178/2025)"
   - "D.M. MASE 15 luglio 2026, n. 223 - Modello Unico Parte III e modifiche al Modello Unico Parte I e II"
+  - "D.M. MASE 11 novembre 2026, n. 364 (GU SG n. 274 del 24/11/2026, avviso) - geoscambio a circuito aperto, art. 25 c. 6-bis D.Lgs. 199/2021"
   - "D.Lgs. 199/2021 art. 19 c. 1 e art. 25 c. 3 lett. a); D.M. MASE 368/2024 (SUER); D.M. 297/2022 - richiamati"
 version: 0.1.0-alpha
 status: alpha
@@ -18,6 +19,7 @@ tags:
   - autorizzazione-unica
   - suer
   - modello-unico
+  - geotermia
 ---
 
 # Regimi autorizzativi degli impianti FER e Modello Unico Parte III (D.Lgs. 190/2024)
@@ -110,6 +112,18 @@ Anche per un intervento elencato nell'Allegato A:
   o su strutture e manufatti fuori terra diversi dagli edifici, nonche' nelle relative pertinenze**,
   fino a **200 kW** (art. 2 c. 1).
 
+## Geotermia a circuito aperto (D.M. MASE 364/2026)
+
+Il **D.M. MASE 11 novembre 2026, n. 364** (avviso in GU Serie Generale n. 274 del 24 novembre 2026) si applica alle **piccole utilizzazioni locali** di calore geotermico **sotto 2 MW termici**, con pozzi fino a 400 m, che **prelevano e reimmettono acque sotterranee** per climatizzazione o calore di processo (art. 1).
+
+- **Regime amministrativo invariato e non definito**: il DM non modifica gli Allegati A, B, C. Negli allegati trascritti compaiono solo le **sonde a circuito chiuso** (All. A sez. I lett. s; All. B sez. I lett. n) e, genericamente, gli "impianti geotermici" fino a 300 MW (All. C sez. I lett. e). Le soglie per i **regimi semplificati** sono rinviate a un **tavolo tecnico** (art. 10 c. 1): la collocazione va confermata con l'amministrazione competente, non dedotta per analogia.
+- **Adempimenti sul ciclo dell'acqua**: la reimmissione in falda e' subordinata all'indagine preventiva **ex art. 104 D.Lgs. 152/2006** (art. 3 c. 4 lett. a); ai fini dell'autorizzazione alla restituzione nello stesso acquifero il progetto e' corredato dell'attestazione di **invarianza idrochimica** e della documentazione sulle interferenze (art. 3 c. 7); gli **usi secondari** non domestici vanno autorizzati (art. 3 c. 6 lett. a, d).
+- **Potenza ai fini abilitativi** = potenza della/e **pompa/e di calore** in kW (art. 3 c. 5 lett. a); **equilibrio di massa** tra presa e resa (lett. c).
+- **Progetto** firmato da professionisti abilitati, con relazione **geologica e idrogeologica** del geologo (art. 5), modellazione, interferenze e **plume termico** (art. 6); **stratigrafia** e **prove di portata** (art. 7); **misura in continuo della temperatura** di presa e resa in falda (art. 8 c. 3) e **misura delle portate** (art. 8 c. 6); iscrizione nel **registro telematico** delle piccole utilizzazioni locali (art. 9).
+- Il DM **non fissa limiti numerici di temperatura**. Entra in vigore il giorno dopo la pubblicazione sul sito MASE (art. 10 c. 3), data non riportata nel testo.
+
+Checklist completa in `references/estratti/geotermia-circuito-aperto-dm-364-2026.md`.
+
 ## Cosa NON fa (limiti)
 
 - **Non presenta istanze** ne' compila moduli: non redige PAS, istanza di AU o Modello Unico.
@@ -121,6 +135,7 @@ Anche per un intervento elencato nell'Allegato A:
 - **Non copre la disciplina regionale**: soglie innalzate, effetto cumulo, stato di adeguamento
   vanno verificati sulla normativa della regione competente.
 - **Non svolge** VIA, VIncA, valutazione paesaggistica ne' la progettazione.
+- **Non colloca il geoscambio a circuito aperto** in un regime del D.Lgs. 190/2024: il D.M. 364/2026 non lo fa e rinvia le soglie dei regimi semplificati a un tavolo tecnico (art. 10 c. 1).
 
 ## Sotto-attivita'
 
@@ -138,19 +153,15 @@ Anche per un intervento elencato nell'Allegato A:
 - **D.M. MASE 15 luglio 2026, n. 223** - **art. 1** (Modello Unico Parte III), **art. 2**
   (modifiche a Parte I e II), **art. 3** (entrata in vigore). Intesa Conferenza unificata Rep. atti
   n. 81/CU del 7 luglio 2026.
-- **Decreto MASE del 12 novembre 2026** (comunicato stampa MASE del 12/11/2026,
-  https://www.mase.gov.it/portale/web/guest/-/geotermia-mase-pubblicato-il-decreto-sugli-impianti-a-circuito-aperto-prime-indicazioni-tecniche-per-la-realizzazione):
-  definisce le caratteristiche degli impianti geotermici a circuito aperto e prime indicazioni tecniche
-  di realizzazione, anche per la climatizzazione di edifici civili. Numero, data esatti e testo in GU
-  **non ancora verificati**: il regime autorizzativo applicabile a questi impianti non e' inquadrato in
-  questa skill e va verificato sul testo del decreto.
+- **D.M. MASE 11 novembre 2026, n. 364** (avviso in **GU Serie Generale n. 274 del 24 novembre 2026**, rif. 26A06115) - prescrizioni per la posa in opera degli impianti di produzione di calore da risorsa geotermica, comprese le opere per il **geoscambio a circuito aperto**, in attuazione dell'art. 25 c. 6-bis D.Lgs. 199/2021: **art. 1** (ambito), **art. 3** (temperature, portate, usi multipli, autorizzazioni sul ciclo dell'acqua), **artt. 5-8** (progetto, perforazione, monitoraggio), **art. 9** (registro telematico), **art. 10** (tavolo tecnico sulle soglie dei regimi semplificati, entrata in vigore).
 - Richiamati, non riprodotti: **D.Lgs. 199/2021** artt. 19 c. 1 e 25 c. 3 lett. a); **D.M. MASE 23
   ottobre 2024, n. 368** (istituzione SUER); **D.M. 2 agosto 2022, n. 297** (Modello Unico Parte I
   e II); **D.M. MASE 11 dicembre 2025, n. 441** (modelli unici PAS e AU).
 
 Dettaglio in `references/sources.yaml`, `references/fonti/dlgs-190-2024-regimi.md`,
-`references/fonti/dm-mase-223-2026.md`, `references/estratti/triage-regimi-amministrativi.md`,
-`references/estratti/modello-unico-parte-iii-suer.md`.
+`references/fonti/dm-mase-223-2026.md`, `references/fonti/dm-mase-364-2026.md`,
+`references/fonti/gu-sg-274-2026-avviso-26a06115.md`, `references/estratti/triage-regimi-amministrativi.md`,
+`references/estratti/modello-unico-parte-iii-suer.md`, `references/estratti/geotermia-circuito-aperto-dm-364-2026.md`.
 
 ## Avvertenza
 

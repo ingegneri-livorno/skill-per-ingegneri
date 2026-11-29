@@ -1,6 +1,6 @@
 schema_version: 1
 skill: impianti-fer-regimi-autorizzativi-dlgs190
-last_verified: 2026-08-09
+last_verified: 2026-11-29
 
 # Fonti per l'inquadramento del regime amministrativo (attivita' libera / PAS /
 # autorizzazione unica) degli interventi su impianti a fonti rinnovabili, e per l'adempimento
@@ -59,3 +59,39 @@ sources:
       stessa data.
       Il DM 2 agosto 2022, n. 297 (Modello Unico Parte I e II) e il DM 11 dicembre 2025, n. 441
       (Modelli Unici PAS e AU) sono citati ma non scaricati: fuori scope v0.1.
+
+  - id: dm-mase-364-2026
+    title: "D.M. MASE 11 novembre 2026, n. 364 - Attuazione dell'art. 25, c. 6-bis, D.Lgs. 199/2021: prescrizioni per la posa in opera degli impianti di produzione di calore da risorsa geotermica, comprese le opere per il geoscambio a circuito aperto"
+    type: decreto-ministeriale
+    url: https://www.mase.gov.it/portale/documents/d/guest/dd_364_11-11-2026-pdf
+    accessed: 2026-11-29
+    sha256: 066db600bebd26c0918f5785b8eeb4e1f72d1afec41218467a3d5b1f09b06466
+    license: public-domain
+    binary_path: not_in_repo/dm-mase-364-2026.pdf
+    md_path: references/fonti/dm-mase-364-2026.md
+    excerpt_path: references/estratti/geotermia-circuito-aperto-dm-364-2026.md
+    notes: |
+      PDF firmato digitalmente sul sito istituzionale MASE, protocollo
+      m_amte.MASE.UDCM DECRETI MINISTRO.R.0000364.11-11-2026 (511284 byte, 10 pagine, colonna
+      singola: estrazione con pdftotext -layout). Il nome file inizia con "dd_" ma l'atto e' un
+      decreto del Ministro (protocollo e firma). Trascrizione integrale nel md_path.
+      Hash verificato riproducibile su due download nella stessa sessione.
+      LIMITE DI RESA: art. 3 senza comma 1 nel PDF; nessun limite numerico di temperatura;
+      nessuna indicazione del regime amministrativo D.Lgs. 190/2024 applicabile (art. 10 c. 1
+      rinvia a un tavolo tecnico per le soglie di potenza dei regimi semplificati); data di
+      pubblicazione sul sito (dies a quo dell'entrata in vigore, art. 10 c. 3) non contenuta nel PDF.
+
+  - id: gu-sg-274-2026-avviso-26a06115
+    title: "Gazzetta Ufficiale Serie Generale n. 274 del 24 novembre 2026 - Avviso MASE 26A06115 di avvenuta pubblicazione del decreto 11 novembre 2026 (geoscambio a circuito aperto)"
+    type: gazzetta-ufficiale-pdf
+    url: https://www.gazzettaufficiale.it/eli/gu/2026/11/24/274/sg/pdf
+    accessed: 2026-11-29
+    sha256: 10d52270bc78fe66f8878d7daea15ea502d3ba441a0362271e1f6cf14682ff98
+    license: public-domain
+    binary_path: not_in_repo/gu-sg-274-2026.pdf
+    md_path: references/fonti/gu-sg-274-2026-avviso-26a06115.md
+    excerpt_path: references/estratti/geotermia-circuito-aperto-dm-364-2026.md
+    notes: |
+      PDF del fascicolo completo della GU (4044602 byte); l'avviso 26A06115 e' a pag. 135 ed e'
+      l'unica parte trascritta. Hash verificato riproducibile su due download nella stessa sessione.
+      L'avviso non riporta il numero del decreto.
