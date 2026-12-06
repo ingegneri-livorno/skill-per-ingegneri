@@ -57,7 +57,7 @@ Se rientra in un'esclusione: documentare e fermarsi.
 
 ### Passo 3 - Verificare se PRATICA VIETATA (art. 5)
 
-Verificare le 8 pratiche vietate (lett. a-h, in vigore dal 02/02/2025) **+ nuovo divieto Omnibus** per sistemi di generazione CSAM / deepfake sessuali non consensuali (provvisorio, adeguamento entro 02/12/2026). Se rientra anche solo in una -> **VIETATO**, non e' possibile immettere sul mercato/mettere in servizio (sanzione fino a 35M EUR o 7% fatturato).
+Verificare le pratiche vietate ex art. 5, incluse le lett. b bis) e b ter) applicabili dal 02/12/2026, con i limiti dei parr. 1 bis e 1 ter. Se rientra in un divieto, classificare come **VIETATO**. Vedi [estratto delle pratiche vietate](../references/estratti/ai-act-art-5-pratiche-vietate.md).
 
 Vedi `ai-act-art-5-pratiche-vietate.md` per dettaglio + esempi.
 
@@ -128,7 +128,7 @@ Se non vietato, non high-risk, non GPAI: verificare se ricade in:
 - Generazione contenuti sintetici -> marcatura machine-readable art. 50 par. 2 (fornitore, anche GPAI)
 - Riconoscimento emozioni / categorizzazione biometrica (non vietato) -> informativa art. 50 par. 3 (deployer)
 - Deepfake -> divulgazione art. 50 par. 4 (deployer)
-- Testo AI per informazione pubblica -> divulgazione art. 50 par. 4 bis (deployer)
+- Testo AI per informazione pubblica -> divulgazione art. 50 par. 4, secondo comma (deployer)
 
 Se rientra: classificazione **rischio limitato (trasparenza)**.
 
@@ -157,12 +157,12 @@ Attenzione caso art. 25 (rebranding/sostanziale modifica): un deployer/distribut
 
 **Ruolo dell'organizzazione**: [Fornitore / Deployer / Importatore / Distributore]
 
-**Date di applicazione rilevanti** (post accordo Digital Omnibus 7 maggio 2026, **provvisorio - non ancora in GUUE**):
+**Date di applicazione rilevanti** (Reg. (UE) 2026/1744, art. 1, punti 39-40):
 - Pratiche vietate (art. 5 lett. a-h): 02/02/2025 ✓
 - AI literacy (art. 4): 02/02/2025 ✓
 - GPAI (art. 53-55): 02/08/2025 ✓
-- Obblighi trasparenza art. 50 (par. 1, 3, 4, 4 bis): 02/08/2026
-- Watermarking art. 50 par. 2 (output sintetici machine-readable): **02/12/2026** (rinvio Omnibus)
+- Art. 50: applicazione generale dal 02/08/2026.
+- Art. 111, par. 4: solo per il par. 2, termine 02/12/2026 per i fornitori di sistemi generativi immessi sul mercato prima del 02/08/2026.
 - Nuovo divieto Omnibus per CSAM / deepfake sessuali non consensuali: **02/12/2026**
 - High-risk Allegato III + FRIA art. 27: **02/12/2027** (era 02/08/2026, rinvio Omnibus)
 - High-risk Allegato I (componenti sicurezza prodotti): **02/08/2028** (era 02/08/2027, rinvio Omnibus)

@@ -7,8 +7,9 @@ title: "AI Act Compliance (IT)"
 summary: "Classificazione sistemi AI + obblighi provider/deployer/GPAI/trasparenza + profili nazionali D.Lgs. 160/2026 (penale, 231, civile, polizia)"
 normative_refs:
   - "Reg. UE 2024/1689 (AI Act)"
+  - "Reg. UE 2026/1744 (Omnibus digitale sull'IA)"
   - "D.Lgs. 160/2026 (adeguamento nazionale: polizia, responsabilità penale e civile)"
-version: 0.2.0
+version: 0.3.0
 status: alpha
 tags:
   - ai-act
@@ -70,12 +71,12 @@ Se la richiesta non e' chiara, chiedi all'utente quale sotto-attivita' desidera 
 | Pratiche vietate (art. 5), alfabetizzazione (art. 4) | 2 febbraio 2025 - **gia' in vigore** |
 | GPAI (capo V), governance, sanzioni GPAI | 2 agosto 2025 - **gia' in vigore** |
 | Obblighi di trasparenza art. 50 (chatbot, deepfake, emozioni, testo informativo) | 2 agosto 2026 |
-| Watermarking art. 50 par. 2 (output sintetici machine-readable) | **2 dicembre 2026** (rinvio Omnibus) |
-| Divieto sistemi generazione CSAM / deepfake sessuali non consensuali | **2 dicembre 2026** (nuovo Omnibus) |
+| Marcatura e rilevabilita' dei contenuti sintetici (art. 50, par. 2) | **2 agosto 2026**; transitorio limitato al **2 dicembre 2026** (art. 111, par. 4) |
+| Nuovi divieti art. 5, par. 1, lett. b bis) e b ter), e parr. 1 bis e 1 ter | **2 dicembre 2026** |
 | Alto rischio Allegato III, FRIA art. 27 | **2 dicembre 2027** (era 2 agosto 2026, rinvio Omnibus) |
 | Alto rischio Allegato I (componenti sicurezza prodotti) | **2 agosto 2028** (era 2 agosto 2027, rinvio Omnibus) |
 
-> **Nota Omnibus (accordo provvisorio 7 maggio 2026)**: l'accordo Parlamento-Consiglio sul Digital Omnibus che rinvia le scadenze sopra **non e' ancora stato pubblicato in GUUE**. Mancano endorsement formale, revisione legale-linguistica e pubblicazione. Le date sopra riflettono l'accordo politico ma vanno riconfermate alla pubblicazione finale. Per casi operativi prima di tale data: pianificare conservativamente sulla data piu' breve fra quella originale del Reg. 2024/1689 e quella Omnibus.
+> **Omnibus in vigore dal 27 luglio 2026** (Reg. (UE) 2026/1744, art. 4; GUUE del 24 luglio). Per il solo art. 50, par. 2, l'art. 111, par. 4, prevedeva tempo fino al 2 dicembre 2026 per i fornitori di sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. Non estendere il transitorio alla sola messa in servizio o agli altri paragrafi dell'art. 50. Le date 2027/2028 riguardano il capo III, sezioni 1-3, escluso l'art. 6, par. 5. Vedi [testo ufficiale verificato](references/fonti/ai-omnibus-2026-1744.md), art. 1, punti 39-40.
 
 ## Fonti normative
 

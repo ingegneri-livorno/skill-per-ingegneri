@@ -8,8 +8,14 @@ versionamento [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Da fare
-- Riconfermare date Omnibus dopo pubblicazione in GUUE (testo definitivo + lettera precisa per il nuovo divieto su CSAM/nudifier/deepfake sessuali)
 - Catalogare linee guida Commissione su pratiche vietate, classificazione art. 6, norme armonizzate
+
+## [0.3.0] - 2026-12-06
+
+### Aggiornamento normativo
+
+- Reg. (UE) 2026/1744 (GUUE L del 24 luglio 2026), art. 1, punti 7, 39-40: testo definitivo e calendario, con fonti PDF verificate e trascritte.
+- Distinti marcatura/rilevabilita' del fornitore, disclosure del deployer e transitorio mirato dell'art. 111, par. 4. Aggiornati task, estratti ed esempi. Linee guida adottate C(2026) 5054 final citate come non vincolanti.
 
 ## [0.2.0] - 2026-09-27
 

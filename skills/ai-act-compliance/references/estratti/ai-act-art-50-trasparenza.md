@@ -1,18 +1,14 @@
 # Estratto: AI Act Art. 50 - Obblighi di trasparenza
 
-**Fonte**: `sources.yaml` id `ai-act-it-eurlex`
-**Data consultazione**: 2026-04-25
-**Hash SHA256**: a61b61706aee6676e3988ab696162d71d759c3debd48b2ecccac3555207f2b0c
+**Fonti**: [Reg. (UE) 2024/1689](../fonti/ai-act-it-eurlex.md), art. 50, GURI pp. 317-318; [Reg. (UE) 2026/1744](../fonti/ai-omnibus-2026-1744.md), art. 1, punti 39-40, GURI p. 159. Provenienza, data e SHA256 in `sources.yaml`.
 
 ---
 
 ## Articolo 50 - Obblighi di trasparenza per i fornitori e i deployer di determinati sistemi di IA
 
-L'art. 50 si applica a sistemi che, pur non essendo high-risk, presentano **rischi specifici di trasparenza** verso le persone fisiche.
+L'art. 50 si verifica indipendentemente dalla classe di rischio. Il par. 6 lascia impregiudicati gli obblighi applicabili del capo III e gli altri obblighi UE o nazionali per i deployer.
 
-**Date di applicazione**:
-- Par. 1 (chatbot), par. 3 (emozioni/categorizzazione biometrica), par. 4 (deepfake), par. 4 bis (testo informazione pubblica): **2 agosto 2026**.
-- Par. 2 (marcatura machine-readable di output sintetici / watermarking): **2 dicembre 2026** (rinviato di 4 mesi dall'accordo provvisorio Digital Omnibus del 7 maggio 2026; accordo non ancora pubblicato in GUUE).
+**Applicazione generale: 2 agosto 2026** (art. 113). Per il solo art. 50, par. 2, l'art. 111, par. 4, prevedeva tempo fino al 2 dicembre 2026 per i fornitori di sistemi che generano contenuti sintetici immessi sul mercato prima del 2 agosto 2026. Non estendere il transitorio alla sola messa in servizio o agli altri paragrafi dell'art. 50.
 
 ### Par. 1 - Sistemi che interagiscono con persone (chatbot, assistenti)
 
@@ -25,7 +21,7 @@ I fornitori garantiscono che i sistemi di IA destinati a interagire con persone 
 
 I fornitori di sistemi di IA, **inclusi sistemi di IA per finalita' generali (GPAI)**, che generano contenuti audio, immagine, video o testo sintetici, **garantiscono che gli output siano marcati in un formato leggibile dalla macchina** e **rilevabili come generati o manipolati artificialmente**.
 
-I fornitori garantiscono che le loro **soluzioni tecniche siano efficaci, interoperabili, robuste e affidabili** nella misura tecnicamente fattibile, considerando le specificita' e i limiti dei diversi tipi di contenuti.
+I fornitori garantiscono che le loro **soluzioni tecniche siano efficaci, interoperabili, robuste e affidabili** nella misura tecnicamente fattibile, considerando le specificita' e i limiti dei diversi tipi di contenuti. Il par. 2 prevede eccezioni: assistenza all'editing standard, nessuna modifica sostanziale dei dati di input del deployer o della loro semantica, oppure attivita' di contrasto autorizzate.
 
 ### Par. 3 - Sistemi di emozioni o categorizzazione biometrica - lato deployer
 
@@ -43,13 +39,13 @@ I deployer di sistemi di IA che generano o manipolano immagini/audio/video che c
 - Uso per attivita' di contrasto autorizzate
 - Quando il contenuto fa parte di un'**opera o programma manifestamente artistici, creativi, satirici, di fiction o analoghi**, l'obbligo si limita a divulgare l'esistenza del contenuto generato/manipolato in **modo appropriato che non ostacoli la fruizione dell'opera**
 
-### Par. 4 (bis) - Testo per informazione pubblica
+### Par. 4, secondo comma - Testo per informazione pubblica
 
 I deployer di sistemi di IA che **generano o manipolano testo** pubblicato per **informare il pubblico su questioni di interesse pubblico** divulgano che il testo e' stato generato o manipolato artificialmente.
 
 **Eccezioni**:
 - Attivita' di contrasto autorizzate
-- Quando il contenuto e' soggetto a **revisione editoriale umana** e una persona fisica/giuridica detiene la **responsabilita' editoriale** della pubblicazione
+- Quando il contenuto e' soggetto a **revisione umana o controllo editoriale** e una persona fisica/giuridica detiene la **responsabilita' editoriale** della pubblicazione
 
 ### Par. 5 - Modalita' di informazione
 
@@ -59,7 +55,7 @@ Le informazioni di cui ai par. 1-4 sono fornite alle persone fisiche **al piu' t
 
 ### Par. 6 - Conservazione obblighi piu' rigorosi
 
-Le disposizioni dell'art. 50 lasciano impregiudicati gli **obblighi piu' rigorosi** di altre normative UE (es. GDPR per dati personali, DSA per piattaforme online, copyright).
+I parr. 1-4 lasciano impregiudicati i requisiti e gli obblighi del capo III e gli altri obblighi di trasparenza dell'Unione o nazionali per i deployer.
 
 ---
 
@@ -77,7 +73,7 @@ Le disposizioni dell'art. 50 lasciano impregiudicati gli **obblighi piu' rigoros
 
 - **Chatbot**: anche uno bot "ovvio" (es. su sito ecommerce con label "AI Assistant") soddisfa il requisito di "ovvieta'". La regola e' lo standard del **ragionevolmente informato**.
 - **Marcatura tecnica deepfake** (par. 2): standard emergente. C2PA, watermarking robusto, metadati EXIF. La Commissione preparera' standard di riferimento.
-- **Eccezione editoriale** (par. 4 bis): un articolo scritto con AI ma editato e firmato da un giornalista non richiede disclosure speciale. Cambia se il testo e' pubblicato come "opinione/news" senza intervento editoriale.
+- **Eccezione editoriale** (par. 4, secondo comma): documentare sia la revisione umana o il controllo editoriale, sia chi detiene la responsabilita' editoriale della pubblicazione.
 - **Accessibilita'**: la disclosure deve essere accessibile (screen reader, lingua semplice). Un footer minuto in 8pt non basta.
 
 ## Sanzioni

@@ -17,9 +17,9 @@
 - **Provider del sistema "AssistAI"** (lo sviluppa e mette in servizio sotto proprio nome/marchio - art. 25 par. 1 puo' applicarsi)
 - **Deployer del modello GPAI** GPT-4 (lo usa)
 
-**Date di applicazione rilevanti** (post accordo provvisorio Digital Omnibus 7 maggio 2026):
+**Date di applicazione rilevanti** (Reg. (UE) 2026/1744):
 - art. 50 par. 1 (disclosure chatbot - obbligo provider): **02/08/2026**
-- art. 50 par. 2 (watermarking output sintetici a carico provider GPAI a monte): **02/12/2026** (rinviato di 4 mesi - Omnibus)
+- Art. 50, par. 2: dal **02/08/2026** per il fornitore del sistema generativo, salvo le eccezioni della norma. Termine **02/12/2026** solo per sistemi immessi sul mercato prima del **02/08/2026** (art. 111, par. 4). Verificare ruoli e obblighi del sistema a valle senza presumere che li esaurisca il modello a monte.
 - art. 4 (AI literacy): **02/02/2025** - gia' applicabile
 
 ## Motivazione
@@ -63,19 +63,16 @@ Il chatbot AssistAI interagisce con clienti finali. NegozioOnline come provider 
 Eccezione "ovvieta'" applicabile? Probabilmente parzialmente - il fatto che sia un assistente AI puo' essere ovvio se ben labelizzato, ma una persona ragionevole potrebbe inizialmente confondere. **Buona pratica: rendere ovvio**.
 
 ### Categoria art. 50 par. 2 (generazione contenuti)?
-Le risposte del chatbot sono testuali e potrebbero rientrare in "contenuti generati artificialmente". Tuttavia:
-- L'art. 50 par. 2 mira principalmente a "deepfake", AI-generated media (audio/immagine/video)
-- Per il testo, par. 4 bis si applica solo a "testo pubblicato per informare il pubblico su questioni di interesse pubblico", che non e' il caso di un chatbot CS
-- Conclusione: par. 2 (marcatura machine-readable) **non si applica** in modo significativo qui
+Se il sistema genera risposte testuali sintetiche, il par. 2 puo' applicarsi al suo fornitore: il testo e' espressamente incluso. Verificare le eccezioni per editing standard o assenza di modifica sostanziale dell'input o della semantica. La conversazione privata e' rilevante per il par. 4, secondo comma, non e' un'esenzione al par. 2. Il dovere eventualmente assolto dal fornitore a monte non esonera automaticamente il fornitore del chatbot.
 
-### Categoria art. 50 par. 4 bis (testo per informazione pubblica)?
+### Categoria art. 50 par. 4, secondo comma (testo per informazione pubblica)?
 **NO**. Conversazione 1-a-1 con utente, non testo pubblicato per informare il pubblico.
 
 ## Obblighi applicabili a NegozioOnline
 
 ### Come provider del sistema AssistAI
 1. **Trasparenza art. 50 par. 1**: garantire che gli utenti sappiano di interagire con AI
-2. **AI literacy art. 4** (gia' in vigore dal 02/02/2025): garantire un livello adeguato di alfabetizzazione AI tra il personale che usa/sviluppa il sistema
+2. **AI literacy art. 4** (gia' in vigore dal 02/02/2025): adottare misure per sostenere l'alfabetizzazione IA delle persone che operano per suo conto; non garantire un livello specifico (Reg. (UE) 2026/1744, art. 1, punto 5)
 
 ### Come deployer del modello GPT-4
 1. **Conformita' alle istruzioni d'uso e ai termini di OpenAI** (le condizioni che OpenAI da' per l'uso del modello includono limitazioni di responsabilita')
