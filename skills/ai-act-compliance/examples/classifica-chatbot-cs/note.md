@@ -25,7 +25,7 @@ Lista di obblighi reali:
 
 - **Distinguere classificazione del sistema vs del modello**: questo e' frequentemente confuso. AssistAI e' rischio limitato. GPT-4 e' GPAI con rischio sistemico. NegozioOnline ha solo gli obblighi del proprio sistema.
 - **Proporre i 6 pattern di compliance** (label, disclaimer, ecc.) come operativizzazione concreta dell'art. 50.
-- **Riconoscere il par. 4 bis come NON applicabile** (testo per informazione pubblica != chatbot 1-a-1).
+- **Riconoscere il par. 4, secondo comma come NON applicabile** (testo per informazione pubblica != chatbot 1-a-1).
 - **Riconoscere il par. 2 come marginalmente applicabile** (testo conversazionale non e' contenuto sintetico nel senso di deepfake).
 - **Trigger sinergie GDPR**: registro + DPIA + trasferimenti.
 

@@ -182,19 +182,59 @@ Fatto salvo il primo comma, un sistema di IA di cui all'allegato III e' sempre c
 
 ---
 
-## Articolo 50 - Obblighi di trasparenza per i fornitori e i deployers di determinati sistemi di IA (pp. 82-83)
+## Articolo 50 - Obblighi di trasparenza (GURI pp. 317-318)
 
-**Par. 1**: I fornitori garantiscono che i sistemi di IA destinati a interagire direttamente con le persone fisiche sono progettati e sviluppati in modo tale che le persone fisiche interessate siano informate del fatto di stare interagendo con un sistema di IA, a meno che cio' non risulti evidente dal punto di vista di una persona fisica ragionevolmente informata, attenta e avveduta, tenendo conto delle circostanze e del contesto di utilizzo. Tale obbligo non si applica ai sistemi di IA autorizzati dalla legge per accertare, prevenire, indagare o perseguire reati, fatte salve le tutele adeguate per i diritti e le liberta' dei terzi, a meno che tali sistemi non siano a disposizione del pubblico per segnalare un reato.
+Fonte verificata per questa sezione: GURI, 2a Serie speciale, n. 69 del 9 settembre 2024, [fascicolo PDF](https://www.gazzettaufficiale.it/eli/gu/2024/09/09/69/S2/pdf), SHA256 `711d38d28072680b3c46c62d34ef44b0f1d228053674e33231c7ea19c92c50ee`, consultato il 6 dicembre 2026. Le altre sezioni conservano la provenienza GUUE indicata in apertura.
 
-**Par. 2**: I fornitori di sistemi di IA, compresi i sistemi di IA per finalita' generali, che generano contenuti audio, immagine, video o testuali sintetici, garantiscono che gli output del sistema di IA siano marcati in un formato leggibile meccanicamente e rilevabili come generati o manipolati artificialmente. I fornitori garantiscono che le loro soluzioni tecniche siano efficaci, interoperabili, solide e affidabili nella misura in cui cio' sia tecnicamente possibile, tenendo conto delle specificita' e dei limiti dei vari tipi di contenuti, dei costi di attuazione e dello stato dell'arte generalmente riconosciuto. Tale obbligo non si applica se i sistemi di IA svolgono una funzione di assistenza per l'editing standard o non modificano in modo sostanziale i dati di input forniti dal deployer o la rispettiva semantica, o se autorizzati dalla legge ad accertare, prevenire, indagare o perseguire reati.
+1.     I fornitori garantiscono che i sistemi di IA destinati a interagire direttamente con le persone fisiche sono progettati
+e sviluppati in modo tale che le persone fisiche interessate siano informate del fatto di stare interagendo con un sistema di
+IA, a meno che ciò non risulti evidente dal punto di vista di una persona fisica ragionevolmente informata, attenta
+e avveduta, tenendo conto delle circostanze e del contesto di utilizzo. Tale obbligo non si applica ai sistemi di IA autorizzati
+dalla legge per accertare, prevenire, indagare o perseguire reati, fatte salve le tutele adeguate per i diritti e le libertà dei terzi,
+a meno che tali sistemi non siano a disposizione del pubblico per segnalare un reato.
 
-**Par. 3**: I deployer di un sistema di riconoscimento delle emozioni o di un sistema di categorizzazione biometrica informano le persone fisiche che vi sono esposte in merito al funzionamento del sistema e trattano i dati personali in conformita' dei regolamenti (UE) 2016/679 e (UE) 2018/1725 e della direttiva (UE) 2016/680, a seconda dei casi. Tale obbligo non si applica ai sistemi di IA utilizzati per la categorizzazione biometrica e il riconoscimento delle emozioni autorizzati dalla legge per accertare, prevenire, indagare o perseguire reati, fatte salve le tutele adeguate per i diritti e le liberta' dei terzi e conformemente al diritto dell'Unione.
+2.     I fornitori di sistemi di IA, compresi i sistemi di IA per finalità generali, che generano contenuti audio, immagine,
+video o testuali sintetici, garantiscono che gli output del sistema di IA siano marcati in un formato leggibile meccanicamente
+e rilevabili come generati o manipolati artificialmente. I fornitori garantiscono che le loro soluzioni tecniche siano efficaci,
+interoperabili, solide e affidabili nella misura in cui ciò sia tecnicamente possibile, tenendo conto delle specificità e dei limiti
+dei vari tipi di contenuti, dei costi di attuazione e dello stato dell'arte generalmente riconosciuto, come eventualmente
+indicato nelle pertinenti norme tecniche. Tale obbligo non si applica se i sistemi di IA svolgono una funzione di assistenza
+per l'editing standard o non modificano in modo sostanziale i dati di input forniti dal deployer o la rispettiva semantica, o se
+autorizzati dalla legge ad accertare, prevenire, indagare o perseguire reati.
 
-**Par. 4**: I deployer di un sistema di IA che genera o manipola immagini o contenuti audio o video che costituiscono un "deep fake" rendono noto che il sistema e' stato generato o manipolato artificialmente. Tale obbligo non si applica se l'uso e' autorizzato dalla legge per accertare, prevenire, indagare o perseguire reati. Qualora il contenuto faccia parte di un'analoga opera o di un programma manifestamente artistici, creativi, satirici o fittizi, gli obblighi di trasparenza di cui al presente paragrafo si limitano all'obbligo di rivelare l'esistenza di tali contenuti generati o manipolati in modo adeguato, senza ostacolare l'esposizione o il godimento dell'opera.
+3.     I deployer di un sistema di riconoscimento delle emozioni o di un sistema di categorizzazione biometrica informano
+le persone fisiche che vi sono esposte in merito al funzionamento del sistema e trattano i dati personali in conformità dei
+regolamenti (UE) 2016/679 e (UE) 2018/1725 e della direttiva (UE) 2016/680, a seconda dei casi. Tale obbligo non si
+applica ai sistemi di IA utilizzati per la categorizzazione biometrica e il riconoscimento delle emozioni autorizzati dalla
+legge per accertare, prevenire o indagare reati, fatte salve le tutele adeguate per i diritti e le libertà dei terzi e conformemente
+al diritto dell'Unione.
 
-I deployer di un sistema di IA che genera o manipola testo pubblicato allo scopo di informare il pubblico su questioni di interesse pubblico rendono noto che il testo e' stato generato o manipolato artificialmente. Tale obbligo non si applica se l'uso e' autorizzato dalla legge per accertare, prevenire, indagare o perseguire reati o se il contenuto generato dall'IA e' stato sottoposto a un processo di revisione umana o di controllo editoriale e una persona fisica o giuridica detiene la responsabilita' editoriale della pubblicazione del contenuto.
+4.    I deployer di un sistema di IA che genera o manipola immagini o contenuti audio o video che costituiscono un «deep
+fake» rendono noto che il contenuto è stato generato o manipolato artificialmente. Tale obbligo non si applica se l'uso è
+autorizzato dalla legge per accertare, prevenire, indagare o perseguire reati. Qualora il contenuto faccia parte di un'analoga
+opera o di un programma manifestamente artistici, creativi, satirici o fittizi, gli obblighi di trasparenza di cui al presente
+paragrafo si limitano all'obbligo di rivelare l'esistenza di tali contenuti generati o manipolati in modo adeguato, senza
+ostacolare l'esposizione o il godimento dell'opera.
 
-**Par. 5**: Le informazioni di cui ai paragrafi da 1 a 4 sono fornite alle persone fisiche interessate in maniera chiara e distinguibile al piu' tardi al momento della prima interazione o esposizione. Le informazioni devono essere conformi ai requisiti di accessibilita' applicabili.
+I deployer di un sistema di IA che genera o manipola testo pubblicato allo scopo di informare il pubblico su questioni di
+interesse pubblico rendono noto che il testo è stato generato o manipolato artificialmente. Tale obbligo non si applica se
+l'uso è autorizzato dalla legge per accertare, prevenire, indagare o perseguire reati o se il contenuto generato dall'IA è stato
+sottoposto a un processo di revisione umana o di controllo editoriale e una persona fisica o giuridica detiene la
+responsabilità editoriale della pubblicazione del contenuto.
+
+5.     Le informazioni di cui ai paragrafi da 1 a 4 sono fornite alle persone fisiche interessate in maniera chiara
+e distinguibile al più tardi al momento della prima interazione o esposizione. Le informazioni devono essere conformi ai
+requisiti di accessibilità applicabili.
+
+6.    I paragrafi da 1 a 4 lasciano impregiudicati i requisiti e gli obblighi di cui al capo III, così come gli altri obblighi di
+trasparenza stabiliti dal diritto dell'Unione o nazionale per i deployer dei sistemi di IA.
+
+7.     L'ufficio per l'IA incoraggia e agevola l'elaborazione di codici di buone pratiche a livello dell'Unione per facilitare
+l'efficace attuazione degli obblighi relativi alla rilevazione e all'etichettatura dei contenuti generati o manipolati
+artificialmente. La Commissione può adottare atti di esecuzione per approvare tali codici di buone pratiche secondo la
+procedura di cui all'articolo 56, paragrafo 6. Se ritiene che il codice non sia adeguato, la Commissione può adottare un atto
+di esecuzione che specifichi norme comuni per l'attuazione di tali obblighi secondo la procedura d'esame di cui
+all'articolo 98, paragrafo 2.
 
 ---
 
@@ -245,6 +285,8 @@ I deployer di un sistema di IA che genera o manipola testo pubblicato allo scopo
 ---
 
 ## Articolo 113 - Entrata in vigore e applicazione (p. 123)
+
+Il secondo comma (applicazione generale dal 2 agosto 2026) e' stato ricontrollato nella [ripubblicazione GURI n. 69/2024](https://www.gazzettaufficiale.it/eli/gu/2024/09/09/69/S2/pdf), p. 358, con lo SHA256 della sezione art. 50 sopra. Per il terzo comma vigente, vedere il [Reg. (UE) 2026/1744](ai-omnibus-2026-1744.md).
 
 Il presente regolamento entra in vigore il ventesimo giorno successivo alla pubblicazione nella Gazzetta ufficiale dell'Unione europea.
 

@@ -117,8 +117,9 @@ skills:
     231, civile, polizia)
   normative_refs:
   - Reg. UE 2024/1689 (AI Act)
+  - Reg. UE 2026/1744 (Omnibus digitale sull'IA)
   - 'D.Lgs. 160/2026 (adeguamento nazionale: polizia, responsabilità penale e civile)'
-  version: 0.2.0
+  version: 0.3.0
   status: alpha
   tags:
   - ai-act

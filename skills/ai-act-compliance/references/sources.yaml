@@ -1,6 +1,6 @@
 schema_version: 1
 skill: ai-act-compliance
-last_verified: 2026-09-27
+last_verified: 2026-12-06
 
 # Ogni sorgente e' un oggetto con i campi:
 #   id: identificatore locale (usato in task files come rinvio)
@@ -19,33 +19,47 @@ sources:
     title: "Regolamento (UE) 2024/1689 del Parlamento europeo e del Consiglio, del 13 giugno 2024, che stabilisce regole armonizzate sull'intelligenza artificiale (legge sull'intelligenza artificiale)"
     type: legge
     url: https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=OJ:L_202401689
-    accessed: 2026-04-25
-    sha256: null
+    download_url: https://www.gazzettaufficiale.it/eli/gu/2024/09/09/69/S2/pdf
+    accessed: 2026-12-06
+    sha256: 711d38d28072680b3c46c62d34ef44b0f1d228053674e33231c7ea19c92c50ee
     license: public-domain
-    binary_path: null
+    binary_path: not_in_repo/ai-act-2024-gu.pdf
     md_path: references/fonti/ai-act-it-eurlex.md
+    excerpt_path: references/estratti/ai-act-art-50-trasparenza.md
     notes: |
-      Testo italiano integrale pubblicato nella GU UE serie L del 12.7.2024, 144 pagine.
-      Entrata in vigore: 1 agosto 2024 (ventesimo giorno dopo la pubblicazione).
-      Date di applicazione originali del Reg. 2024/1689 (trascritte dal PDF EUR-Lex):
-        Applicazione generale: 2 agosto 2026.
-        Applicazione anticipata capo I e II (pratiche vietate): 2 febbraio 2025.
-        Applicazione anticipata capo V (GPAI) e capo III sez. 4: 2 agosto 2025.
-        Applicazione art. 6 par. 1 (componenti di sicurezza prodotti): 2 agosto 2027.
-      Aggiornamento Digital Omnibus (accordo provvisorio 7 maggio 2026, NON ANCORA PUBBLICATO IN GUUE):
-        Alto rischio Allegato III + FRIA art. 27: 2 dicembre 2027 (era 2 agosto 2026)
-        Alto rischio Allegato I (art. 6 par. 1): 2 agosto 2028 (era 2 agosto 2027)
-        Watermarking art. 50 par. 2: 2 dicembre 2026 (era 2 agosto 2026)
-        Nuovo divieto sistemi generazione CSAM / deepfake sessuali non consensuali: 2 dicembre 2026
-        Da riconfermare alla pubblicazione del testo definitivo in GUUE.
-      SHA256 non verificabile da CI: EUR-Lex risponde con challenge WAF AWS (HTTP 202,
-      corpo vuoto) a qualsiasi richiesta programmatica, impedendo il download del PDF.
-      binary_path impostato null di conseguenza. Il testo e' stato letto sul PDF
-      (SHA256 originale a61b6170... calcolato il 2026-04-25) e trascritto in
-      references/fonti/ai-act-it-eurlex.md (329 righe). URL canonico alternativo:
-      http://data.europa.eu/eli/reg/2024/1689/oj (reindirizza a eur-lex con WAF).
-      Prima del release stabile occorre trovare un mirror scaricabile e verificare
-      l'hash. L'estratto committato e' la prova di lettura effettiva del PDF.
+      Testo originario GUUE L del 12.7.2024. L'hash e' del fascicolo GURI,
+      2a Serie speciale n. 69 del 09.09.2024, che ripubblica il regolamento.
+      Art. 50 verificato alle pp. 317-318; art. 113, data generale, a p. 358.
+      Per gli artt. 111 e 113 aggiornati vedere ai-omnibus-2026-1744.
+
+  - id: ai-omnibus-2026-1744
+    title: "Regolamento (UE) 2026/1744 del Parlamento europeo e del Consiglio, dell'8 luglio 2026 (Omnibus digitale sull'IA)"
+    type: legge
+    url: https://eur-lex.europa.eu/eli/reg/2026/1744/oj/ita
+    download_url: https://www.gazzettaufficiale.it/eli/gu/2026/09/21/74/S2/pdf
+    accessed: 2026-12-06
+    sha256: 683f49b6eb141d1f5e94fbb23e07a5fd453e2c8e66f1252dca03d1856dc3e3f2
+    license: public-domain
+    binary_path: not_in_repo/ai-omnibus-2026-gu.pdf
+    md_path: references/fonti/ai-omnibus-2026-1744.md
+    notes: |
+      GUUE L, 2026/1744, 24.7.2026. Hash del fascicolo GURI, 2a Serie speciale
+      n. 74 del 21.09.2026, ripubblicazione 26CE2252, pp. 125-165. L'art. 1,
+      punti 7, 39 e 40, modifica gli artt. 5, 111 e 113 dell'AI Act.
+
+  - id: ec-art50-guidelines-c2026-5054
+    title: "Commissione europea, Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50, C(2026) 5054 final"
+    type: linea-guida
+    url: https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems
+    download_url: https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-07/guidelines_on_the_implementation_of_the_transparency_obligations_for_certain_ai_systems_under_article_50_of_the_ai_act_bzptwqhk0ikg1dtlddap41psfy_131215.pdf
+    accessed: 2026-12-06
+    sha256: 30861fc5de31205846f023068069c92fabc7271ebeac6af7bef68b97f0a33f66
+    license: cc-by
+    binary_path: not_in_repo/ec-art50-guidelines.pdf
+    md_path: references/fonti/ec-art50-guidelines-c2026-5054.md
+    notes: |
+      Linee guida adottate il 20 luglio 2026, non vincolanti (punto 5).
+      Il punto 153, pp. 49-50, non prevale sul testo dell'art. 111, par. 4.
 
   - id: dlgs-160-2026-gu214
     title: "D.Lgs. 9 settembre 2026, n. 160 - Adeguamento della normativa nazionale alle disposizioni del regolamento (UE) 2024/1689 [...] in materia di utilizzo dei sistemi di intelligenza artificiale per l'attivita' di polizia e di responsabilita' civile e penale"
